@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #faf9f6;
+  --color-alabaster: #f4f1ea;
+  --color-gold: #c5a059;
+  --color-gold-dark: #a6823d;
+  --color-obsidian: #1a1a1a;
+  --color-charcoal: #2c2a27;
+  --color-sage: #4a5d4e;
+  --color-sage-light: #e9eee9;
+  --font-serif: "Playfair Display", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #faf9f6;
+    color: #1a1a1a;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Smooth fade-in settle for tab & modal transitions (compositor-only) */
+@keyframes softFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-soft-fade {
+  animation: softFadeIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-soft-fade {
+    animation: none;
+  }
+}

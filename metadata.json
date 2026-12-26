@@ -1,0 +1,6 @@
+{
+  "name": "Heaven Unisex Salon",
+  "description": "Luxury boutique unisex salon in New Amritsar Colony, Amritsar. Book hair care, nail art, bridal makeup, skin treatments, and grooming online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
